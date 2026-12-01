@@ -1,3 +1,7 @@
+# 1.1.0 (NeoForge 1.21.1)
+
+- O relatório de conflitos de teclas aguarda o carregamento da configuração do cliente.
+
 # 1.0.1
 
 - Botão de execução rápida **▶** ao lado de cada lista salva, nas três versões do mod.

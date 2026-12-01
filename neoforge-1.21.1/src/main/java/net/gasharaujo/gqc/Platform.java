@@ -30,7 +30,7 @@ public final class Platform {
     public static int defaultDelay() { return DELAY.get(); }
     public static void defaultDelay(int value) { DELAY.set(value); SPEC.save(); }
     public static void updateReport(List<String> report) {
-        if (!REPORT.get().equals(report)) { REPORT.set(report); SPEC.save(); }
+        if (SPEC.isLoaded() && !REPORT.get().equals(report)) { REPORT.set(report); SPEC.save(); }
     }
     public static KeyMapping createMapping(String name, String key, String modifier) {
         KeyMapping mapping = new KeyMapping(name, KeyConflictContext.IN_GAME, InputConstants.UNKNOWN, "key.categories.gqc");
